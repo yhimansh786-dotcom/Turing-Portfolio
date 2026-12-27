@@ -1,0 +1,1384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101014">
+<title>Himanshu Digital | Vector Artist & Illustrator</title>
+<meta name="description" content="Portfolio of Himanshu Digital, an Adobe Illustrator vector artist specializing in character design, line art, mascots and digital illustrations.">
+
+<style>
+/* ==============================
+   1. GLOBAL STYLES
+================================= */
+
+:root {
+    --bg: #101014;
+    --surface: #19191f;
+    --surface-light: #22222b;
+    --text: #f5f5f7;
+    --muted: #a5a5b0;
+    --accent: #b8f36b;
+    --border: rgba(255,255,255,0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+.section-label {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.section-title {
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+    letter-spacing: -1.5px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 600px;
+    font-size: 15px;
+}
+
+/* ==============================
+   2. HEADER & LOGO
+================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(16,16,20,0.92);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-logo {
+    height: 44px;
+    width: auto;
+    max-width: 160px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+.brand-name {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+}
+
+.brand-name span {
+    color: var(--accent);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.availability {
+    border: 1px solid rgba(184,243,107,0.35);
+    background: rgba(184,243,107,0.08);
+    color: var(--accent);
+    padding: 8px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* ==============================
+   3. HERO SECTION
+================================= */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    right: -100px;
+    top: 30px;
+    background: radial-gradient(
+        circle,
+        rgba(184,243,107,0.10),
+        transparent 70%
+    );
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+    padding: 80px 0;
+}
+
+.hero-tag {
+    display: inline-block;
+    color: var(--accent);
+    background: rgba(184,243,107,0.09);
+    border: 1px solid rgba(184,243,107,0.22);
+    border-radius: 30px;
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 28px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.08;
+    letter-spacing: -3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero-description {
+    color: var(--muted);
+    max-width: 620px;
+    font-size: 17px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 23px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: #111;
+}
+
+.btn-primary:hover {
+    background: #d0ff91;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid var(--border);
+    color: white;
+}
+
+.btn-outline:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* ==============================
+   4. PORTFOLIO GALLERY
+================================= */
+
+.gallery-section {
+    background: #131318;
+}
+
+.gallery-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 38px;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    background: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    padding: 10px 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #111;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+}
+
+.art-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+    animation: fadeIn 0.4s ease;
+}
+
+.art-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(184,243,107,0.45);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* IMPORTANT IMAGE FRAMING:
+   Every artwork uses a 4:3 frame.
+   Object-fit: contain prevents cropping.
+*/
+
+.art-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: #1a1a22;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.art-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 12px;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.art-card:hover .art-image img {
+    transform: scale(1.035);
+}
+
+.art-info {
+    padding: 19px;
+}
+
+.art-category {
+    color: var(--accent);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-weight: 700;
+}
+
+.art-info h3 {
+    font-size: 19px;
+    margin: 7px 0;
+}
+
+.art-info p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.view-more {
+    color: var(--accent);
+    font-size: 12px;
+    display: inline-block;
+    margin-top: 13px;
+    font-weight: 700;
+}
+
+.no-results {
+    display: none;
+    color: var(--muted);
+    padding: 40px 0;
+    text-align: center;
+}
+
+/* ==============================
+   5. LIGHTBOX MODAL
+================================= */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    background: rgba(0,0,0,0.93);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.lightbox.open {
+    display: flex;
+}
+
+.lightbox-content {
+    width: min(900px, 100%);
+    max-height: 95vh;
+    overflow-y: auto;
+    background: #19191f;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 20px;
+    position: relative;
+}
+
+.lightbox-close {
+    position: absolute;
+    right: 16px;
+    top: 12px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: #282830;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.lightbox-image {
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #101014;
+    border-radius: 9px;
+    margin-bottom: 22px;
+    padding: 12px;
+}
+
+.lightbox-image img {
+    max-width: 90vw;
+    max-height: 80vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.lightbox-details {
+    padding: 5px 5px 12px;
+}
+
+.lightbox-details h2 {
+    font-size: 27px;
+    margin: 6px 0;
+}
+
+.lightbox-details p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 9px;
+}
+
+.tool-label {
+    display: inline-block;
+    margin-top: 15px;
+    background: rgba(184,243,107,0.1);
+    color: var(--accent);
+    border-radius: 5px;
+    padding: 7px 12px;
+    font-size: 12px;
+}
+
+/* ==============================
+   6. ABOUT SECTION
+================================= */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.about-text {
+    color: var(--muted);
+    font-size: 15px;
+    margin-top: 20px;
+    line-height: 1.9;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+    margin-top: 30px;
+}
+
+.skill {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 17px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    border-color: var(--accent);
+}
+
+.skill span {
+    color: var(--accent);
+    display: block;
+    font-size: 11px;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+/* ==============================
+   7. CONTACT SECTION
+================================= */
+
+.contact-section {
+    background: #15151b;
+    text-align: center;
+    border-top: 1px solid var(--border);
+}
+
+.contact-content {
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact-content .section-description {
+    margin: auto;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* ==============================
+   8. FOOTER
+================================= */
+
+footer {
+    padding: 25px 0;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+footer span {
+    color: var(--accent);
+}
+
+/* ==============================
+   9. RESPONSIVE DESIGN
+================================= */
+
+@media(max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid {
+        gap: 35px;
+    }
+
+    .nav-right {
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+@media(max-width: 650px) {
+    .section {
+        padding: 70px 0;
+    }
+
+    .navbar {
+        min-height: 72px;
+    }
+
+    .brand-logo {
+        height: 38px;
+        max-width: 110px;
+    }
+
+    .brand-name {
+        font-size: 15px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-right {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #19191f;
+        border-bottom: 1px solid var(--border);
+        padding: 22px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav-right.show {
+        display: flex;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .nav-links a {
+        display: block;
+    }
+
+    .availability {
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1.8px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .gallery-heading {
+        align-items: start;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .lightbox-content {
+        padding: 12px;
+    }
+}
+
+@media(max-width: 380px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand {
+        gap: 7px;
+    }
+
+    .brand-logo {
+        height: 32px;
+        max-width: 75px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ==============================
+     HEADER
+================================= -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#" class="brand">
+
+            <!-- CHANGE YOUR LOGO HERE -->
+            <img src="Image/HD Logo.png"
+                 alt="Himanshu Digital Logo"
+                 class="brand-logo">
+
+            <div class="brand-name">
+                Himanshu <span>Digital</span>
+            </div>
+
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="nav-right" id="navRight">
+
+            <ul class="nav-links">
+                <li><a href="#showcase">Showcase</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+                <!-- CHANGE YOUR LINKEDIN URL -->
+                <li>
+                    <a href="https://www.linkedin.com/in/himanshu-yadav-b4791b446"
+                       target="_blank"
+                       rel="noopener noreferrer">LinkedIn ↗</a>
+                </li>
+            </ul>
+
+            <div class="availability">
+                ● Open to Remote / Freelance
+            </div>
+
+        </div>
+    </div>
+</header>
+
+
+<!-- ==============================
+     HERO SECTION
+================================= -->
+
+<section class="hero">
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                ✦ Adobe Illustrator Vector Artist
+            </div>
+
+            <h1>
+                Creative Vector Art.<br>
+                <span>Characters With Life.</span>
+            </h1>
+
+            <p class="hero-description">
+                Hi, I'm Himanshu — a vector artist and illustrator
+                specializing in character design, clean line art,
+                mascots and creative digital illustrations.
+                Available immediately for remote opportunities
+                and freelance projects.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#showcase" class="btn btn-primary">
+                    Explore My Work ↗
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Let's Connect
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ==============================
+     PORTFOLIO SHOWCASE
+================================= -->
+
+<section class="section gallery-section" id="showcase">
+
+    <div class="container">
+
+        <div class="gallery-heading">
+
+            <div>
+                <div class="section-label">Selected Artwork</div>
+
+                <h2 class="section-title">
+                    My Creative Showcase
+                </h2>
+
+                <p class="section-description">
+                    A collection of vector illustrations, character
+                    concepts, mascots and monochrome artwork.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- FILTER TABS -->
+
+        <div class="filters" id="filters">
+
+            <button class="filter-btn active" data-filter="All">
+                All
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="Character Illustrations">
+                Character Illustrations
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="Monochrome & Line Art">
+                Monochrome & Line Art
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="Mascots & Cartooning">
+                Mascots & Cartooning
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="Early Concepts">
+                Early Concepts
+            </button>
+
+        </div>
+
+
+        <!-- GALLERY CARDS ARE GENERATED USING JAVASCRIPT -->
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+
+        <div class="no-results" id="noResults">
+            No artwork found in this category.
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ==============================
+     ABOUT SECTION
+================================= -->
+
+<section class="section" id="about">
+
+    <div class="container about-grid">
+
+        <div>
+
+            <div class="section-label">About Me</div>
+
+            <h2 class="section-title">
+                Turning Ideas Into<br>
+                Vector Creations.
+            </h2>
+
+            <p class="about-text">
+                I'm Himanshu, working as a creative vector artist
+                under the name Himanshu Digital. I specialize in
+                creating digital illustrations, expressive character
+                designs, mascots and detailed vector artwork using
+                Adobe Illustrator.
+
+                <br><br>
+
+                My focus is on clean shapes, balanced compositions,
+                creative concepts and visually engaging designs.
+                I'm currently available for remote roles and
+                freelance collaborations.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <div class="section-label">My Expertise</div>
+
+            <h2 class="section-title">
+                Core Skills
+            </h2>
+
+            <div class="skills-grid">
+
+                <div class="skill">
+                    <span>01</span>
+                    Adobe Illustrator
+                </div>
+
+                <div class="skill">
+                    <span>02</span>
+                    Character Art
+                </div>
+
+                <div class="skill">
+                    <span>03</span>
+                    Line Vectors
+                </div>
+
+                <div class="skill">
+                    <span>04</span>
+                    Mascot Design
+                </div>
+
+                <div class="skill">
+                    <span>05</span>
+                    E-Commerce Design
+                </div>
+
+                <div class="skill">
+                    <span>06</span>
+                    Poster Design
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ==============================
+     CONTACT SECTION
+================================= -->
+
+<section class="section contact-section" id="contact">
+
+    <div class="container contact-content">
+
+        <div class="section-label">Get In Touch</div>
+
+        <h2 class="section-title">
+            Let's Create Something<br>
+            Great Together.
+        </h2>
+
+        <p class="section-description">
+            Looking for a dedicated vector artist or illustrator
+            for your team? I'm available for remote opportunities,
+            freelance projects and creative collaborations.
+        </p>
+
+        <div class="contact-links">
+
+            <!-- CHANGE YOUR EMAIL ADDRESS -->
+            <a href="himanshu.digitalsite@gmail.com"
+               class="btn btn-primary">
+                ✉ Email Me
+            </a>
+
+            <!-- CHANGE YOUR LINKEDIN URL -->
+            <a href="https://www.linkedin.com/in/himanshu-yadav-b4791b446"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-outline">
+                LinkedIn ↗
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ==============================
+     LIGHTBOX MODAL
+================================= -->
+
+<div class="lightbox"
+     id="lightbox"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="lightboxTitle"
+     aria-hidden="true">
+
+    <div class="lightbox-content">
+
+        <button class="lightbox-close"
+                id="lightboxClose"
+                aria-label="Close image">
+            ×
+        </button>
+
+        <div class="lightbox-image">
+            <img id="lightboxImg" src="" alt="">
+        </div>
+
+        <div class="lightbox-details">
+
+            <div class="art-category" id="lightboxCategory"></div>
+
+            <h2 id="lightboxTitle"></h2>
+
+            <p id="lightboxDescription"></p>
+
+            <span class="tool-label">
+                ✦ Created with Adobe Illustrator
+            </span>
+
+            <p>
+                Original vector artwork by Himanshu Digital.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ==============================
+     FOOTER
+================================= -->
+
+<footer>
+    <div class="container">
+        © <span id="year"></span>
+        Himanshu Digital. All Rights Reserved.
+        <br>
+        Original Artwork & Creative Illustrations.
+    </div>
+</footer>
+
+
+<!-- ==============================
+     JAVASCRIPT
+================================= -->
+
+<script>
+
+/* =================================
+   1. PORTFOLIO ARTWORK DATA
+
+   Replace image paths below if you
+   want to use different artwork.
+================================= */
+
+const artworks = [
+
+    {
+        title: "Warrior",
+        category: "Character Illustrations",
+        image: "Image/Warrior.jpg",
+        description:
+        "Battle-worn warrior character in a stylized mountain and sky scene."
+    },
+
+    {
+        title: "Girl Portrait",
+        category: "Character Illustrations",
+        image: "Image/Babbie.jpg",
+        description:
+        "Female character illustration set against an evening street background."
+    },
+
+    {
+        title: "Lion Vector",
+        category: "Monochrome & Line Art",
+        image: "Image/Lion.png",
+        description:
+        "Black-and-white lion head vector with sharp linework."
+    },
+
+    {
+        title: "Flying Bird",
+        category: "Monochrome & Line Art",
+        image: "Image/Bird.png",
+        description:
+        "Minimal black-and-white bird illustration with curved strokes."
+    },
+
+    {
+        title: "City Skyline",
+        category: "Monochrome & Line Art",
+        image: "Image/City.png",
+        description:
+        "Clean line-art buildings and city skyline vector."
+    },
+
+    {
+        title: "Kids Icons",
+        category: "Monochrome & Line Art",
+        image: "Image/Kids.png",
+        description:
+        "Simple black-and-white boy and girl avatar icons."
+    },
+
+    {
+        title: "Cute Panda",
+        category: "Mascots & Cartooning",
+        image: "Image/Vector Panda.jpg",
+        description:
+        "Panda mascot illustration with bamboo and soft shading."
+    },
+
+    {
+        title: "Rooster & Eggs",
+        category: "Mascots & Cartooning",
+        image: "Image/Vector Cock.jpg",
+        description:
+        "Cartoon rooster character with eggs in a nest."
+    },
+
+    {
+        title: "Boy Character",
+        category: "Early Concepts",
+        image: "Image/Vector Boy.jpg",
+        description:
+        "Early flat-color cartoon boy character study."
+    },
+
+    {
+        title: "Water Drop Cartoon",
+        category: "Early Concepts",
+        image: "Image/Vector Cartoon.jpg",
+        description:
+        "Early simple water-drop mascot concept."
+    }
+
+];
+
+
+/* =================================
+   2. GENERATE GALLERY
+================================= */
+
+const galleryGrid = document.getElementById("galleryGrid");
+const noResults = document.getElementById("noResults");
+
+function renderGallery(filter = "All") {
+
+    galleryGrid.innerHTML = "";
+
+    const filteredArtworks = artworks.filter(art => {
+        return filter === "All" || art.category === filter;
+    });
+
+    noResults.style.display =
+        filteredArtworks.length === 0 ? "block" : "none";
+
+    filteredArtworks.forEach((art) => {
+
+        const card = document.createElement("article");
+        card.className = "art-card";
+        card.tabIndex = 0;
+        card.setAttribute("role", "button");
+        card.setAttribute("aria-label", "View " + art.title);
+
+        const imageFrame = document.createElement("div");
+        imageFrame.className = "art-image";
+
+        const img = document.createElement("img");
+        img.src = art.image;
+        img.alt = art.title;
+        img.loading = "lazy";
+
+        img.onerror = function() {
+            this.alt = art.title + " - Image file not found";
+            this.style.opacity = "0.25";
+        };
+
+        imageFrame.appendChild(img);
+
+        const info = document.createElement("div");
+        info.className = "art-info";
+
+        const category = document.createElement("div");
+        category.className = "art-category";
+        category.textContent = art.category;
+
+        const title = document.createElement("h3");
+        title.textContent = art.title;
+
+        const description = document.createElement("p");
+        description.textContent = art.description;
+
+        const more = document.createElement("span");
+        more.className = "view-more";
+        more.textContent = "View Artwork ↗";
+
+        info.append(category, title, description, more);
+
+        card.append(imageFrame, info);
+
+        card.addEventListener("click", () => {
+            openLightbox(art);
+        });
+
+        card.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                openLightbox(art);
+            }
+        });
+
+        galleryGrid.appendChild(card);
+
+    });
+
+}
+
+
+/* =================================
+   3. FILTER BUTTONS
+================================= */
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        filterButtons.forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        const selectedFilter = button.dataset.filter;
+
+        renderGallery(selectedFilter);
+
+    });
+
+});
+
+
+/* =================================
+   4. LIGHTBOX FUNCTIONALITY
+================================= */
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightboxImg");
+const lightboxTitle = document.getElementById("lightboxTitle");
+const lightboxCategory = document.getElementById("lightboxCategory");
+const lightboxDescription =
+    document.getElementById("lightboxDescription");
+
+const lightboxClose = document.getElementById("lightboxClose");
+
+let lastFocusedElement = null;
+
+function openLightbox(art) {
+
+    lastFocusedElement = document.activeElement;
+
+    lightboxImg.src = art.image;
+    lightboxImg.alt = art.title;
+
+    lightboxTitle.textContent = art.title;
+    lightboxCategory.textContent = art.category;
+    lightboxDescription.textContent = art.description;
+
+    lightbox.classList.add("open");
+    lightbox.setAttribute("aria-hidden", "false");
+
+    document.body.style.overflow = "hidden";
+
+    lightboxClose.focus();
+
+}
+
+function closeLightbox() {
+
+    lightbox.classList.remove("open");
+    lightbox.setAttribute("aria-hidden", "true");
+
+    document.body.style.overflow = "";
+
+    lightboxImg.src = "";
+
+    if (lastFocusedElement) {
+        lastFocusedElement.focus();
+    }
+
+}
+
+lightboxClose.addEventListener("click", closeLightbox);
+
+lightbox.addEventListener("click", (event) => {
+
+    if (event.target === lightbox) {
+        closeLightbox();
+    }
+
+});
+
+document.addEventListener("keydown", (event) => {
+
+    if (event.key === "Escape" && lightbox.classList.contains("open")) {
+        closeLightbox();
+    }
+
+});
+
+
+/* =================================
+   5. MOBILE NAVIGATION
+================================= */
+
+const menuToggle = document.getElementById("menuToggle");
+const navRight = document.getElementById("navRight");
+
+menuToggle.addEventListener("click", () => {
+
+    const isOpen = navRight.classList.toggle("show");
+
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.textContent = isOpen ? "×" : "☰";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navRight.classList.remove("show");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+
+    });
+
+});
+
+
+/* =================================
+   6. AUTOMATIC COPYRIGHT YEAR
+================================= */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+/* =================================
+   7. INITIALIZE WEBSITE
+================================= */
+
+renderGallery("All");
+
+</script>
+
+</body>
+</html>
